@@ -64,6 +64,10 @@ footer {
   margin-inline: auto;
 }
 
+.grid {
+  display: block;
+}
+
 .title {
   font-family: monospace;
   font-weight: 700;
@@ -92,5 +96,13 @@ footer {
     .title {
       flex-shrink: 0;
     }
+  }
+}
+
+@media (width > 64em) {
+  .grid {
+    display: grid;
+    grid-template-columns: minmax(500px, 2fr) minmax(300px, 1fr);
+    gap: var(--token-spacing-lg);
   }
 }
