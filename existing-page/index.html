@@ -56,8 +56,15 @@
           pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
           culpa qui officia deserunt mollit anim id est laborum.
         </p>
-        <details class="stack">
-          <summary class="title" data-size="sm">Show more information</summary>
+        <div class="stack">
+          <button id="open-modal" class="open-modal">
+            Show more information
+          </button>
+        </div>
+        <dialog id="modal" class="modal" aria-label="More information">
+          <button id="close-modal" class="close-modal" aria-label="Close modal">
+            x
+          </button>
           <p>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
@@ -112,7 +119,7 @@
             pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
             culpa qui officia deserunt mollit anim id est laborum.
           </p>
-        </details>
+        </dialog>
       </aside>
     </div>
     <footer>
@@ -121,4 +128,17 @@
       </div>
     </footer>
   </body>
+
+  <script>
+    const modal = document.getElementById("modal");
+    const openModal = document.getElementById("open-modal");
+    const closeModal = document.getElementById("close-modal");
+
+    openModal.addEventListener("click", () => {
+      modal.showModal();
+    });
+    closeModal.addEventListener("click", () => {
+      modal.close();
+    });
+  </script>
 </html>
