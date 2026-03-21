@@ -10,10 +10,32 @@ export const Review = ({ product, author }: ReviewProps) => {
   return (
     <section className={styles.header}>
       <div className="wrapper">
-        <h2>{author.name}</h2>
+        <img src="https://placehold.co/40x40" alt="" />
+        <div>
+          <h2>{author.name}</h2>
+          <p>{author.location}</p>
+        </div>
       </div>
       <div className="wrapper">
-        <h1>{product.title}</h1>
+        <img src="https://placehold.co/640x480" alt={product.title} />
+        <div>
+          <p>Review</p>
+          <h1>{product.title}</h1>
+        </div>
+        <div>
+          <p>{product.rating}/10</p>
+          <p>Price on Amazon</p>
+          <p>${product.price}.00</p>
+          <a href={product.affiliateLink} target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+        </div>
+        <div>
+          <ul>
+            <li><span>Pros </span>{product.pros}</li>
+            <li><span>Cons </span>{product.cons}</li>
+            <li><span>Buy? </span>{product.shouldBuy}</li>
+          </ul>
+          <p>{product.description}</p>
+        </div>
       </div>
     </section>
   );

@@ -10,7 +10,7 @@ export const product:Product = {
   cons: "Finicky cables, slightly uncomfortable over long periods",
   shouldBuy: "Yes, strong recommendation.",
   description:
-    "I love these headphones and they're my go to cans when I'm sitting at my desk. The only major con is that htye squeeze my head a bit if I wear them all day.",
+    "I love these headphones and they're my go to cans when I'm sitting at my desk. The only major con is that they squeeze my head a bit if I wear them all day.",
   imageUrl: "/p5.jpg",
 };
 
