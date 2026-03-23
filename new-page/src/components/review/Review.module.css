@@ -1,0 +1,221 @@
+.reviewSection {
+  padding-top: 15px;
+}
+
+.authorContainer {
+  display: flex;
+  justify-content: start;
+  align-items: start;
+  gap: 14px;
+  margin-bottom: 15px;
+}
+
+.authorPhoto {
+  width: 50px;
+  height: 50px;
+  border-radius: 100%;
+}
+
+.authorName {
+  font-size: 18px;
+  line-height: 20px;
+  margin: 0;
+  font-weight: 700;
+}
+
+.authorLocation {
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 300;
+}
+
+.imageContainer,
+.contentContainer {
+  /* this breaks out of the wrapper on mobile; we remove this on desktop */
+  width: 100vw;
+  margin-left: 50%;
+  transform: translate3d(-50%, 0, 0);
+}
+
+.imageContainer {
+  aspect-ratio: 3/2;
+  position: relative;
+  overflow: hidden;
+
+  & img {
+    position: absolute;
+    width: 100%;
+    top:0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    object-fit: cover;
+    object-position: center;
+  }
+}
+
+.contentContainer {
+  display: grid;
+  grid-template-columns: 1fr;
+  background-color: #fff;
+  padding: 30px 20px 20px;
+}
+
+.contentRating {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.flexWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+}
+
+.productRatingScore {
+  width: 100%;
+  width: 134px;
+  aspect-ratio: 1/1;
+  border-radius: 100%;
+  background: radial-gradient(43.82% 49.98% at 50.15% 50.02%, #FFFFFF 0%, #EAEAEA 100%) /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */;
+  border: 1px solid rgba(151, 151, 151, 0.2654);
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0.31px;
+
+  img {
+    width: 76px;
+  }
+
+  p {
+    color: rgba(0, 0, 0, 0.5);
+    margin-top: 3px;
+
+    span {
+      color: rgba(0, 0, 0, 1);
+    }
+  }
+}
+
+.affiliateLink {
+  display: block;
+  margin-inline: auto;
+  width: 100%;
+  max-width: 210px;
+  min-height: 44px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4.5px;
+  background-color: rgba(255, 212, 99, 1);
+  box-shadow: 0px 1px 0px 0px rgba(186, 125, 25, 1);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 0.29px;
+  text-decoration: none;
+  color: inherit;
+  margin-top: 30px;
+
+  img {
+    margin-left: 8px;
+    margin-bottom: -9px;
+  }
+}
+
+.contentDetails {
+  margin-top: 50px;
+  font-size: 16px;
+  line-height: 20px;
+
+  ul {
+    list-style: none;
+    padding: none;
+    margin-bottom: 44px;
+
+    li {
+      padding: 0 0 0 60px;
+      position: relative;
+      min-height: 30px;
+
+      &:not(:last-of-type) {
+        margin-bottom: 17px;
+      }
+
+      &.pros::before,
+      &.cons::before,
+      &.buy::before {
+        content: "";
+        display: block;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 44px;
+        height: 44px;
+      }
+
+      &.pros::before {
+        background-image: url("../../assets/iconPros.png");
+      }
+      &.cons::before {
+        background-image: url("../../assets/iconCons.png");
+      }
+      &.buy::before {
+        background-image: url("../../assets/iconBuy.png");
+      }
+    }
+  }
+}
+
+@media (width > 768px) {
+  .imageContainer,
+  .contentContainer {
+    width: 100%;
+    margin-left: 0;
+    transform: none;
+  }
+
+  .reviewSection {
+    padding-top: 42px;
+    margin-bottom: 76px;
+  }
+
+  .contentContainer {
+    grid-template-columns: 2fr 1fr;
+    column-gap: 30px;
+    padding-inline: 35px;
+    padding-bottom: 47px;
+    box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.1);
+    border-radius: 0 0 4px 4px;
+  }
+
+  .contentRating {
+    grid-row: 1 / span 2;
+    grid-column: 2 / -1;
+    margin-top: -80px;
+    position: relative;
+    z-index: 10;
+  }
+
+  .contentDetails {
+    margin-top: 24px;
+  }
+
+  .flexWrapper {
+    display: block;
+  }
+
+  .productRatingScore {
+      width: 196px;
+
+      img {
+        width: 111px;
+      }
+  }
+}

@@ -11,12 +11,12 @@ export const product:Product = {
   shouldBuy: "Yes, strong recommendation.",
   description:
     "I love these headphones and they're my go to cans when I'm sitting at my desk. The only major con is that they squeeze my head a bit if I wear them all day.",
-  imageUrl: "/p5.jpg",
+  imageUrl: "p5.png",
 };
 
 export const author:Author = {
   id: "2",
   name: "John Smitherington",
   location: "Boise, Idaho",
-  imageUrl: "/john.jpg",
+  imageUrl: "john-smitherington.png",
 };
