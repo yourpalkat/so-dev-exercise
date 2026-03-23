@@ -27,8 +27,8 @@ export const Review = ({ product, author }: ReviewProps) => {
         </div>
         <div className={styles.contentContainer}>
           <div className={styles.contentTitle}>
-            <p>Review</p>
-            <h1>{product.title}</h1>
+            <p className="bold">Review</p>
+            <h1 className={styles.productName}>{product.title}</h1>
           </div>
           <div className={styles.contentRating}>
             <div className={styles.flexWrapper}>
@@ -38,7 +38,7 @@ export const Review = ({ product, author }: ReviewProps) => {
               </div>
               <div>
                 <p>Price on Amazon</p>
-                <p className="bold">{intl.format(product.price)}</p>
+                <p className={`bold ${styles.price}`}>{intl.format(product.price)}</p>
               </div>
             </div>
             <a 

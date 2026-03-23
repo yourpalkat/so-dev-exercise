@@ -1,12 +1,36 @@
-body {
-  background-color: #f3f3f3;
-  color: #333;
+:root {
+  font-size: 62.5%;
   font-family: "Ubuntu", sans-serif;
+
+  --font-size-sm: 1.4rem;
+  --font-size-body: 1.6rem;
+  --font-size-l: 1.8rem;
+  --font-size-xl: 2.6rem;
+  --font-size-xxl: 3.2rem;
+
+  --color-white: rgba(255, 255, 255, 1);
+  --color-black: rgba(0, 0, 0, 1);
+  --color-light-grey: rgba(243, 243, 243, 1);
+  --color-med-grey: rgba(151, 151, 151, 0.2654);
+  --color-dk-grey: rgba(0, 0, 0, 0.5);
+  --color-yellow: rgba(255, 212, 99, 1);
+
+  --surface-primary: var(--color-white);
+  --surface-secondary: var(--color-light-grey);
+  --content-primary: var(--color-black);
+  --content-accent: var(--color-yellow);
+}
+
+body {
+  background-color: var(--surface-secondary);
+  color: var(--content-primary);
+  font-size: var(--font-size-body);
+  font-weight: 300;
   line-height: 1.5;
 }
 
 .wrapper {
-  inline-size: min(100% - 2rem, 41.25rem);
+  inline-size: min(100% - 2rem, 66rem);
   margin-inline: auto;
 }
 
@@ -23,4 +47,8 @@ body {
 
 .bold {
   font-weight: 700;
+}
+
+.semibold {
+  font-weight: 500;
 }
