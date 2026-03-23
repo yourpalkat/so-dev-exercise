@@ -1,5 +1,11 @@
 import type { Product, Author } from "./types";
 
+// I'm assuming the content for the review page would come out of a CMS; frequently what happens 
+// is that the frontend has to start work before the backend is ready, so i often just mock my best
+// guess as to a data structure. The Review component would just be a dumb display component; 
+// I'm assuming the page-level component would get the data from an API call or what have you 
+// and just pass the required content down via props
+
 export const product:Product = {
   id: "1",
   title: "B&W P5 Headphones",

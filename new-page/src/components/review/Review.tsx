@@ -6,6 +6,8 @@ interface ReviewProps {
   author: Author
 }
 
+// I'm a "write everything thrice" kind of person, this kind of thing would get broken out into a helper
+// function if we used it in multiple places
 const intl = new Intl.NumberFormat("en-US", {
   style: "currency",
   currency: "USD",
