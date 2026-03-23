@@ -1,0 +1,61 @@
+header {
+  border-bottom: var(--color-white);
+}
+
+.headerContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  padding-top: 23px;
+  padding-bottom: 15px;
+}
+
+.logo {
+  display: block;
+}
+
+.headerForm {
+  flex-grow: 1;
+  max-width: 36.8rem; 
+  position: relative;
+  margin-top: 0.6rem;
+
+  &::after {
+    content: "";
+    display: block;
+    position: absolute;
+    background-image: url("../../assets/iconMail.png");
+    width: 30px;
+    height: 20px;
+    right: 11px;
+    top: 16px;
+  }
+}
+
+.emailInput {
+  font-size: var(--font-size-sm);
+  width: 100%;
+  min-width: 28rem;
+  padding: 13px 11px;
+  border: none;
+  box-shadow: 1px 1px 0px 0px rgba(0, 0, 0, 0.2546) inset;
+}
+
+@media (width > 768px) {
+  .headerContainer {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 19px;
+    padding-bottom: 21px;
+  }
+
+  .headerForm {
+    margin-top: 0;
+  }
+
+  .emailInput {
+    font-size: var(--font-size-body);
+  }
+}
